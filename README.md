@@ -92,7 +92,7 @@ Na faculdade, trabalho em equipe com Scrum/Kanban, prototipo telas no Figma e j�
 
 
 <b>Idiomas</b><br>
-**Inglês (avançado)  ·  Espanhol (intermediário)  ·  Italiano (básico)**
+**Inglês (avançado)  ·  Espanhol (básico)**
 
 
 ---
