@@ -24,7 +24,7 @@
 
 Estudante de **Engenharia de Software na PUC-Campinas** (conclusão prevista em 2029) e **desenvolvedor em formação**, em busca do meu **primeiro estágio** em desenvolvimento de software.
 
-Comecei pela base: escrevi programas em **C** e **Assembly 8086**, onde precisei lidar com memória, registradores e lógica de verdade. Foi isso que me fez gostar de entender *como* as coisas funcionam, e não só de fazê-las funcionar. Hoje levo essa curiosidade para a web, criando interfaces, integrando APIs e publicando o que construo.
+Comecei pela base: escrevi programas em **C** e **Assembly 8086**, onde precisei lidar com memória, registradores e lógica de verdade. Foi isso que me fez gostar de entender *como* as coisas funcionam, e não só de fazê-las funcionar. Hoje também desenvolvo aplicações, criando interfaces, integrando APIs e publicando o que construo.
 
 Meu projeto principal é o **InvestX**, uma plataforma de acompanhamento e simulação de investimentos que desenvolvo sozinho desde fevereiro de 2026, com dados de mercado, gráficos e um chatbot. Ainda está em evolução, e é nele que mais aprendo.
 
