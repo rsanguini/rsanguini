@@ -22,7 +22,7 @@
 
 ##  Olá, eu sou o Rafael
 
-Estudante de **Engenharia de Software na PUC-Campinas** (conclusão prevista em 2029) e **desenvolvedor web em formação**, em busca do meu **primeiro estágio** em desenvolvimento de software.
+Estudante de **Engenharia de Software na PUC-Campinas** (conclusão prevista em 2029) e **desenvolvedor em formação**, em busca do meu **primeiro estágio** em desenvolvimento de software.
 
 Comecei pela base: escrevi programas em **C** e **Assembly 8086**, onde precisei lidar com memória, registradores e lógica de verdade. Foi isso que me fez gostar de entender *como* as coisas funcionam, e não só de fazê-las funcionar. Hoje levo essa curiosidade para a web, criando interfaces, integrando APIs e publicando o que construo.
 
